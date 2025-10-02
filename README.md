@@ -49,6 +49,12 @@ Thanks to Busline, you can choose your favorite programming pattern between **ca
 > [!WARNING]
 > All listed method names and variables in this document will use `snake_case` convention, but actual language-specific implementation follows the language convention (e.g. snake case for Python and camel case for Java). 
 
+## Why another pub/sub library?
+
+Busline aims to provide an unified way to shared event-based messages across multiple and different channels, providing support for both programming style (event handlers and iterators), in order to make programmers free to choose their favorite style.
+
+In other words, Busline is the fundamental layer between low-level communication protocals (e.g., MQTT) and large high-level applications (e.g., Orbitalis).  
+
 ## Pub/Sub Overview
 
 **Publisher** and **Subscriber** are used in messaging patterns commonly used in software architecture to enable **decoupled communication between components**. 
@@ -85,7 +91,7 @@ flowchart LR
 ```
 
 
-## Quick start
+## An Illustrative Example
 
 1. Choose your context: [Local](#local-implementation), [MQTT](#mqtt-implementation) or both
 2. Choose what you need: [Publisher](#publisher), [Subscriber](#subscriber) or both (i.e., [Client](#client))
